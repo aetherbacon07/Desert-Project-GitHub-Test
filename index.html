@@ -550,8 +550,8 @@ Easy does it. //Eaassy.//
 You carefully and slowly climb down, taking out your penlight for some visibility. It&#39;s not much, but it does help with your footing. You manage to get down, and your survey your landscape. You see something that looks like a stream up ahead, and you attempt to chart out your path.
 
 
-(else-if: $backpackFixed is true)+(text-color: cyan)[[[Get Moving -&gt;Journey from Cliffs with Compass]]]
-(else:)+(text-color: cyan)[[[Get Moving -&gt;Journey from Cliffs without Compass]]]</tw-passagedata><tw-passagedata pid="36" name="Dunes at Night" tags="no-scroll" position="450,1475" size="100,100">Dusk has fallen, and the sand is cool enough now that you aren&#39;t burning underneath the light of the sun. 
+(if: $backpackFixed is true)[(text-color: cyan)[[Get Moving -&gt;Journey from Cliffs with Compass]]]
+(else:)[(text-color: cyan)[[Get Moving -&gt;Journey from Cliffs without Compass]]]</tw-passagedata><tw-passagedata pid="36" name="Dunes at Night" tags="no-scroll" position="450,1475" size="100,100">Dusk has fallen, and the sand is cool enough now that you aren&#39;t burning underneath the light of the sun. 
 
 Now you have a new objective. 
 
@@ -575,9 +575,9 @@ It is getting harder to see.
 
 You go into your backpack and pull out your small flashlight. It&#39;s probably going to do next to nothing, but you&#39;ll at least get to see where your feet are landing. You try to make quick work of your short daylight hours, moving quickly. 
 But the sun keeps sinking lower, and you have vastly underestimated how truly dark it gets when there is no sign of civilization. Your little torch does almost nothing against the black -- your only reprieve is that thankfully the stars and moon are visible, providing enough light to barely see. 
-The moon a million something something miles away is doing more for you than your little pen light. Stupid penlight. You&#39;re going to the amazon return desk right after ... whatever you call this. 
+The moon a million something something miles away is doing more for you than your little pen light. Stupid penlight. You&#39;re going to the Amazon return desk right after ... whatever you call this. 
 
-Ha! normalcy.
+Ha! Normalcy.
 
 (if: $hasCompass is true)+(text-color: cyan)[[[Continue On -&gt;Night Dunes with Compass]]]
 (else-if: $backpackFixed is true)+(text-color: cyan)[[[Continue On -&gt;Night Dunes with Compass]]]
